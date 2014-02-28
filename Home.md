@@ -1,1 +1,1 @@
-[[Nice installation guide](http://www.jenv.be/)]
+[Nice installation guide](http://www.jenv.be/)
