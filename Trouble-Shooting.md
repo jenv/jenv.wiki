@@ -1,0 +1,44 @@
+# Trouble Shooting
+
+## Problems encountered when installing jenv via brew
+
+### scenario
+After adding the following to your **.bash_profile** as per suggestion when installing jenv using brew.
+
+```bash
+# To enable shims and autocompletion add to your profile:
+if which jenv > /dev/null; then eval "$(jenv init -)"; fi
+
+# To use Homebrew's directories rather than ~/.jenv add to your profile:
+export JENV_ROOT=/usr/local/opt/jenv
+```
+Then, when you tried to add a java version using jenv like so:
+
+`jenv add /Library/Java/JavaVirtualMachines/jdk1.7.0_51.jdk/Contents/Home`
+
+You may receive the following error:
+
+`ln: /usr/local/opt/jenv/versions/oracle64-1.7.0.51: No such file or directory`
+
+### solution
+
+The implication of installing jenv using brew seems to be that you need to use sudo in order to use jenv. So to solve the aforementioned issue, add sudo to the command like so:
+
+`sudo jenv add /Library/Java/JavaVirtualMachines/jdk1.7.0_51.jdk/Contents/Home`
+
+This applies when using any jenv command. For example using `jenv versions` gives the following output:
+
+```bash
+* system (set by /usr/local/opt/jenv/version)
+```
+
+However, after prefixing with sudo to the command e.g. `sudo jenv versions` will give the correct results such as below:
+
+```bash
+* system (set by /Users/[your-username]/.jenv/version)
+  oracle64-1.6.0.65
+  oracle64-1.7.0.51
+```
+
+
+
