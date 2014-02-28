@@ -1,1 +1,1 @@
-Welcome to the jenv wiki!??
+[[Nice installation guide](http://www.jenv.be/)]
