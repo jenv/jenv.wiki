@@ -20,7 +20,7 @@ You may receive the following error:
 
 `ln: /usr/local/opt/jenv/versions/oracle64-1.7.0.51: No such file or directory`
 
-### solution
+### solution 1 (deprecated - see solution 2)
 
 The implication of installing jenv using brew seems to be that you need to use sudo in order to use jenv. So to solve the aforementioned issue, add sudo to the command like so:
 
@@ -39,6 +39,11 @@ However, after prefixing with sudo to the command e.g. `sudo jenv versions` will
   oracle64-1.6.0.65
   oracle64-1.7.0.51
 ```
+### solution 2
+By removing the following from your .bash_profile, you will not have to use sudo when using jenv.
 
+```bash
+export JENV_ROOT=/usr/local/opt/jenv
+```
 
 
