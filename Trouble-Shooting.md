@@ -40,7 +40,7 @@ However, after prefixing with sudo to the command e.g. `sudo jenv versions` will
   oracle64-1.7.0.51
 ```
 ### solution 2
-By removing the following from your .bash_profile, you will not have to use sudo when using jenv.
+By adding the following to your .bash_profile, you will not have to use sudo when using jenv.
 
 ```bash
 export JENV_ROOT=/usr/local/opt/jenv
