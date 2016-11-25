@@ -1,5 +1,5 @@
 * --version
-* add
+* [add]
 * commands
 * completions
 * disable-plugin
