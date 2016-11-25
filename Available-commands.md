@@ -1,40 +1,40 @@
---version
-add
-commands
-completions
-disable-plugin
-doctor
-enable-plugin
-exec
-global
-global-options
-help
-hooks
-info
-init
-javahome
-local
-local-options
-options
-options-file
-options-file-read
-options-file-write
-options-origin
-plugins
-prefix
-refresh-versions
-rehash
-remove
-root
-shell
-shell-options
-shims
-version
-version-file
-version-file-read
-version-file-write
-version-name
-version-origin
-versions
-whence
-which
+* --version
+* add
+* commands
+* completions
+* disable-plugin
+* doctor
+* enable-plugin
+* exec
+* global
+* global-options
+* help
+* hooks
+* info
+* init
+* javahome
+* local
+* local-options
+* options
+* options-file
+* options-file-read
+* options-file-write
+* options-origin
+* plugins
+* prefix
+* refresh-versions
+* rehash
+* remove
+* root
+* shell
+* shell-options
+* shims
+* version
+* version-file
+* version-file-read
+* version-file-write
+* version-name
+* version-origin
+* versions
+* whence
+* which
