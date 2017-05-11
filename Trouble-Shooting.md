@@ -46,4 +46,11 @@ By adding the following to your .bash_profile, you will not have to use sudo whe
 export JENV_ROOT=/usr/local/opt/jenv
 ```
 
+## Java binary in path is not in the jenv shims.
+If, when running `jenv doctor`, you see
+```bash
+[ERROR]	Java binary in path is not in the jenv shims.
+[ERROR]	Please check your path, or try using /path/to/java/home is not a valid path to java installation.
+```
+make sure `export JENV_ROOT=/usr/local/opt/jenv` appears before `if which jenv > /dev/null; then eval "$(jenv init -)"; fi` in .bash_profile.
 
