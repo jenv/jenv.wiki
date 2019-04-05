@@ -45,6 +45,15 @@ By adding the following to your .bash_profile, you will not have to use sudo whe
 ```bash
 export JENV_ROOT=/usr/local/opt/jenv
 ```
+If you still get the same error try this first:
+```
+$ jenv add /Library/Java/JavaVirtualMachines/jdk1.8.0_152.jdk/Contents/Home/
+ln: /Users/user/.jenv/versions/oracle64-1.8.0.152: No such file or directory
+# Try this to resolve:
+mkdir -p /Users/user/.jenv/versions/oracle64-1.8.0.152
+jenv add /Library/Java/JavaVirtualMachines/jdk1.8.0_152.jdk/Contents/Home/
+# After this other java versions should no longer error out.
+```
 
 ## Java binary in path is not in the jenv shims.
 If, when running `jenv doctor`, you see
